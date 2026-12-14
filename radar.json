@@ -1,12 +1,47 @@
 {
-  "generated_at": "Sun 13 Dec 06:58",
+  "generated_at": "Mon 14 Dec 06:49",
   "items": [
-    {"topic": "AI", "title": "Andon Labs gave GPT, Claude and Gemini $1,000 each to run real businesses; all 15 startups lost money", "source": "the-decoder.com", "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/"},
-    {"topic": "AI", "title": "Former OpenAI and Anthropic safety staffers join Encode to push for laws limiting frontier AI development", "source": "techcrunch.com", "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"},
-    {"topic": "AI", "title": "Ai2 releases open Molmo 3 vision models (4B and 8B) with 3D spatial understanding and distance estimates", "source": "the-decoder.com", "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"},
-    {"topic": "Gaming", "title": "Injustice 3 roster revealed ahead of its April 27, 2027 launch, with Static, Constantine and Plastic Man joining", "source": "nintendolife.com", "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"},
-    {"topic": "Gaming", "title": "Fortnite Winterfest 2026 starts December 17 with free presents and four new holiday skins", "source": "vice.com", "url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/"},
-    {"topic": "Gadgets", "title": "XTEINK teases the X6, its first 6-inch Kindle-sized E Ink reader running Licorice OS for EPUB and TXT", "source": "goodereader.com", "url": "https://goodereader.com/blog/electronic-readers/the-upcoming-xteink-x6-will-try-to-take-on-the-amazon-kindle"},
-    {"topic": "Málaga", "title": "Three new red-light cameras in Málaga start issuing fines Monday at Explanada de la Estación, Manuel Azaña and Carlos Haya", "source": "elespanol.com", "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261212/nuevos-radares-foto-rojo-malaga-empiezan-multar-lunes-carriles-vigilan/1003744492545_0.html"}
+    {
+      "topic": "AI",
+      "title": "OpenAI posts 12 AI-made math manuscripts, incl. a 150-page Riemann proof a professor calls a \"psychedelic dream\"",
+      "source": "the-decoder.com",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+    },
+    {
+      "topic": "AI",
+      "title": "Tracebit: decoy Tetris, Pong and Frogger traps kept AI hacking agents busy for hours during AWS attacks",
+      "source": "tomshardware.com",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+    },
+    {
+      "topic": "AI",
+      "title": "Trump memo orders US agencies to use AI to find weak spots in their own internet-facing systems",
+      "source": "thenextweb.com",
+      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+    },
+    {
+      "topic": "Gaming",
+      "title": "Halo: Campaign Evolved on PS5 gets a free Firefight update on December 15 with ten co-op maps",
+      "source": "pushsquare.com",
+      "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+    },
+    {
+      "topic": "Gaming",
+      "title": "Activision confirms Spyro: A Realm Beyond's physical Switch 2 edition is a Game-Key Card, not a full cartridge",
+      "source": "nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+    },
+    {
+      "topic": "Gadgets",
+      "title": "Hard drive prices nearly doubled in a year as AI data centers buy up supply and helium stays scarce",
+      "source": "engadget.com",
+      "url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/"
+    },
+    {
+      "topic": "Málaga",
+      "title": "New direct bus from Fuengirola and Mijas to Hospital Costa del Sol starts today with 18 weekday trips",
+      "source": "elespanol.com",
+      "url": "https://www.elespanol.com/malaga/20261213/malaga-estrenara-bus-directo-fuengirola-hospital-costa-sol-reforzara-conexiones-metropolitanas/1003744492854_0.html"
+    }
   ]
 }
