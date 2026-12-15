@@ -1,47 +1,47 @@
 {
-  "generated_at": "Mon 14 Dec 06:49",
+  "generated_at": "Tue 15 Dec 06:46",
   "items": [
     {
       "topic": "AI",
-      "title": "OpenAI posts 12 AI-made math manuscripts, incl. a 150-page Riemann proof a professor calls a \"psychedelic dream\"",
-      "source": "the-decoder.com",
-      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+      "title": "OpenAI launches Skydive: ChatGPT operates your Mac by voice, over 10x faster than its old computer use",
+      "source": "openai.com",
+      "url": "https://openai.com/index/meet-skydive/"
     },
     {
       "topic": "AI",
-      "title": "Tracebit: decoy Tetris, Pong and Frogger traps kept AI hacking agents busy for hours during AWS attacks",
-      "source": "tomshardware.com",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent"
+      "title": "Google rolls out free Gemini agent that links Gmail and Calendar into one ongoing chat in US, Canada, more",
+      "source": "gizmodo.com",
+      "url": "https://gizmodo.com/googles-new-gemini-agent-turns-its-suite-of-apps-into-one-continuous-conversation-2000852562"
     },
     {
       "topic": "AI",
-      "title": "Trump memo orders US agencies to use AI to find weak spots in their own internet-facing systems",
-      "source": "thenextweb.com",
-      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems"
+      "title": "UK competition watchdog orders Meta to let rival AI agents work on WhatsApp during its antitrust probe",
+      "source": "engadget.com",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
     },
     {
       "topic": "Gaming",
-      "title": "Halo: Campaign Evolved on PS5 gets a free Firefight update on December 15 with ten co-op maps",
-      "source": "pushsquare.com",
-      "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update"
+      "title": "Larian will play its new Divinity live on stage for an hour at PAX East in April, with the crowd voting",
+      "source": "comicbook.com",
+      "url": "https://comicbook.com/gaming/news/divinity-developer-larian-studios-announces-gameplay-reveal-event-2027/"
     },
     {
       "topic": "Gaming",
-      "title": "Activision confirms Spyro: A Realm Beyond's physical Switch 2 edition is a Game-Key Card, not a full cartridge",
-      "source": "nintendolife.com",
-      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+      "title": "Xbox lifts profanity bans wrongly issued to players who unlocked a GTA 6 achievement with a swear in its name",
+      "source": "videogameschronicle.com",
+      "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/"
     },
     {
       "topic": "Gadgets",
-      "title": "Hard drive prices nearly doubled in a year as AI data centers buy up supply and helium stays scarce",
+      "title": "iOS 27.3 is out with Apple's redesigned Health app: AI Insights tab, Longevity tab and Health Age score",
       "source": "engadget.com",
-      "url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/"
+      "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/"
     },
     {
       "topic": "Málaga",
-      "title": "New direct bus from Fuengirola and Mijas to Hospital Costa del Sol starts today with 18 weekday trips",
+      "title": "Campanillas mega-district plan grows to up to 9,000 homes and high-rises, with a reserve for Metro to the PTA",
       "source": "elespanol.com",
-      "url": "https://www.elespanol.com/malaga/20261213/malaga-estrenara-bus-directo-fuengirola-hospital-costa-sol-reforzara-conexiones-metropolitanas/1003744492854_0.html"
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261214/nuevo-megabarrio-malaga-sube-apuesta-viviendas-edificios-altura-campanillas/1003744492105_0.html"
     }
   ]
 }
