@@ -1,47 +1,47 @@
 {
-  "generated_at": "Tue 15 Dec 06:46",
+  "generated_at": "Wed 16 Dec 06:50",
   "items": [
     {
       "topic": "AI",
-      "title": "OpenAI launches Skydive: ChatGPT operates your Mac by voice, over 10x faster than its old computer use",
-      "source": "openai.com",
-      "url": "https://openai.com/index/meet-skydive/"
+      "title": "Kling 4.5 Preview launches worldwide: single-pass AI videos up to 45 seconds, plus a cheaper 480p Draft Mode",
+      "source": "technode.com",
+      "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/"
     },
     {
       "topic": "AI",
-      "title": "Google rolls out free Gemini agent that links Gmail and Calendar into one ongoing chat in US, Canada, more",
-      "source": "gizmodo.com",
-      "url": "https://gizmodo.com/googles-new-gemini-agent-turns-its-suite-of-apps-into-one-continuous-conversation-2000852562"
+      "title": "Apple Intelligence finally reaches China with iOS 27.3, with Siri and Writing Tools running on Alibaba's Qwen",
+      "source": "macrumors.com",
+      "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/"
     },
     {
       "topic": "AI",
-      "title": "UK competition watchdog orders Meta to let rival AI agents work on WhatsApp during its antitrust probe",
-      "source": "engadget.com",
-      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+      "title": "Claude can now build custom iPhone and iPad Home Screen widgets from plain-language requests (beta)",
+      "source": "macrumors.com",
+      "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
     },
     {
       "topic": "Gaming",
-      "title": "Larian will play its new Divinity live on stage for an hour at PAX East in April, with the crowd voting",
-      "source": "comicbook.com",
-      "url": "https://comicbook.com/gaming/news/divinity-developer-larian-studios-announces-gameplay-reveal-event-2027/"
+      "title": "Nintendo sets a 15-minute Metroid Ravenous Direct for Jan 7; the Switch 2 game launches Jan 28 at $59.99",
+      "source": "nintendo.com",
+      "url": "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/"
     },
     {
       "topic": "Gaming",
-      "title": "Xbox lifts profanity bans wrongly issued to players who unlocked a GTA 6 achievement with a swear in its name",
-      "source": "videogameschronicle.com",
-      "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/"
+      "title": "Survival hit Green Hell passes 15 million copies sold across all platforms",
+      "source": "store.steampowered.com",
+      "url": "https://store.steampowered.com/news/app/815370/view/715672383014307459"
     },
     {
       "topic": "Gadgets",
-      "title": "iOS 27.3 is out with Apple's redesigned Health app: AI Insights tab, Longevity tab and Health Age score",
+      "title": "Apple's Home Collection of LG and Schneider cameras, locks and thermostats goes on sale Dec 16, from $200",
       "source": "engadget.com",
-      "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/"
+      "url": "https://engadget.com/2346239/apple-home-collection-available"
     },
     {
       "topic": "Málaga",
-      "title": "Campanillas mega-district plan grows to up to 9,000 homes and high-rises, with a reserve for Metro to the PTA",
+      "title": "Málaga bus and Metro ridership up 4.06% to 62.6M trips Jan-Oct, outpacing Madrid, Barcelona and Seville",
       "source": "elespanol.com",
-      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261214/nuevo-megabarrio-malaga-sube-apuesta-viviendas-edificios-altura-campanillas/1003744492105_0.html"
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261215/malaga-desafia-grandes-capitales-transporte-publico-crece-madrid-barcelona-sevilla/1003744491529_0.html"
     }
   ]
 }
