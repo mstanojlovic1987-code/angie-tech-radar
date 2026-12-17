@@ -1,47 +1,47 @@
 {
-  "generated_at": "Wed 16 Dec 06:50",
+  "generated_at": "Thu 17 Dec 06:55",
   "items": [
     {
       "topic": "AI",
-      "title": "Kling 4.5 Preview launches worldwide: single-pass AI videos up to 45 seconds, plus a cheaper 480p Draft Mode",
-      "source": "technode.com",
-      "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/"
+      "title": "Anthropic: about 43,000 AI agents ran at once internally in October, versus roughly 5,300 employees",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
     },
     {
       "topic": "AI",
-      "title": "Apple Intelligence finally reaches China with iOS 27.3, with Siri and Writing Tools running on Alibaba's Qwen",
-      "source": "macrumors.com",
-      "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/"
+      "title": "Google makes Gemini's Mac computer-use agent free for users in the US, India, Japan and Korea",
+      "source": "engadget.com",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
     },
     {
       "topic": "AI",
-      "title": "Claude can now build custom iPhone and iPad Home Screen widgets from plain-language requests (beta)",
-      "source": "macrumors.com",
-      "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
+      "title": "Claude Code adds voice conversations in beta on web and desktop for Pro, Max, Ultra and Team plans",
+      "source": "claude.com",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
     },
     {
       "topic": "Gaming",
-      "title": "Nintendo sets a 15-minute Metroid Ravenous Direct for Jan 7; the Switch 2 game launches Jan 28 at $59.99",
-      "source": "nintendo.com",
-      "url": "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/"
+      "title": "Saudi PIF merges Savvy Games Group with EA to form Savvy Entertainment, led by EA CEO Andrew Wilson",
+      "source": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
     },
     {
       "topic": "Gaming",
-      "title": "Survival hit Green Hell passes 15 million copies sold across all platforms",
-      "source": "store.steampowered.com",
-      "url": "https://store.steampowered.com/news/app/815370/view/715672383014307459"
+      "title": "Bungie's Marathon gets a free Starter Edition alongside its Evolved update in March",
+      "source": "dotesports.com",
+      "url": "https://dotesports.com/marathon/news/marathon-free-starter-edition-announcement"
     },
     {
       "topic": "Gadgets",
-      "title": "Apple's Home Collection of LG and Schneider cameras, locks and thermostats goes on sale Dec 16, from $200",
-      "source": "engadget.com",
-      "url": "https://engadget.com/2346239/apple-home-collection-available"
+      "title": "LG unveils a 116-inch Micro RGB TV with a four-color backlight that adds cyan LEDs, ahead of CES 2027",
+      "source": "lg.com",
+      "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga bus and Metro ridership up 4.06% to 62.6M trips Jan-Oct, outpacing Madrid, Barcelona and Seville",
-      "source": "elespanol.com",
-      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261215/malaga-desafia-grandes-capitales-transporte-publico-crece-madrid-barcelona-sevilla/1003744491529_0.html"
+      "title": "Málaga council gives initial approval to its 2027 budget: a record €1.3 billion, up 5.4%",
+      "source": "malagaes.com",
+      "url": "https://www.malagaes.com/el-pleno-del-ayuntamiento-de-malaga-da-aprobacion-inicial-al-presupuesto-municipal-para-2027-que-supera-por-primera-vez-los-1-300-millones-de-euros-y-crece-un-54/"
     }
   ]
 }
