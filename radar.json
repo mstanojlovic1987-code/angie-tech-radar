@@ -1,47 +1,47 @@
 {
-  "generated_at": "Thu 17 Dec 06:55",
+  "generated_at": "Fri 18 Dec 06:55",
   "items": [
     {
       "topic": "AI",
-      "title": "Anthropic: about 43,000 AI agents ran at once internally in October, versus roughly 5,300 employees",
-      "source": "anthropic.com",
-      "url": "https://www.anthropic.com/institute/scaling-agents"
+      "title": "Mistral releases two open-weight models, Mistral Nano and the 422B-parameter Flash 5, to rival Chinese labs",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
     },
     {
       "topic": "AI",
-      "title": "Google makes Gemini's Mac computer-use agent free for users in the US, India, Japan and Korea",
-      "source": "engadget.com",
-      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
+      "title": "Lovable's AI app builder can now build native iOS and Android apps and submit them to app stores",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     {
       "topic": "AI",
-      "title": "Claude Code adds voice conversations in beta on web and desktop for Pro, Max, Ultra and Team plans",
-      "source": "claude.com",
-      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+      "title": "US Commerce Secretary Lutnick plans a rule requiring AI chips smuggled into China to be remotely disabled",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
     },
     {
       "topic": "Gaming",
-      "title": "Saudi PIF merges Savvy Games Group with EA to form Savvy Entertainment, led by EA CEO Andrew Wilson",
-      "source": "gamedeveloper.com",
-      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+      "title": "Circana: GTA VI is the biggest US game launch ever, pushing November spending to a record $7.14 billion",
+      "source": "invenglobal.com",
+      "url": "https://www.invenglobal.com/articles/30158/gta-vi-delivers-the-biggest-video-game-launch-in-us-history-says-circana"
     },
     {
       "topic": "Gaming",
-      "title": "Bungie's Marathon gets a free Starter Edition alongside its Evolved update in March",
-      "source": "dotesports.com",
-      "url": "https://dotesports.com/marathon/news/marathon-free-starter-edition-announcement"
+      "title": "GameMaker announces layoffs and a restructuring, saying it must change its business model",
+      "source": "pcgamer.com",
+      "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/"
     },
     {
       "topic": "Gadgets",
-      "title": "LG unveils a 116-inch Micro RGB TV with a four-color backlight that adds cyan LEDs, ahead of CES 2027",
-      "source": "lg.com",
-      "url": "https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-unveils-quad-color-micro-rgb-ai-tv-featuring-worlds-first-ultra-density-rgb-color-tech-with-quad-color-enhancer/"
+      "title": "Apple's Home Collection goes on sale: seven LG-made smart home devices, from a $249.95 doorbell to cameras",
+      "source": "digitaltrends.com",
+      "url": "https://digitaltrends.com/home/apple-home-collection-lg-accessories-on-sale"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga council gives initial approval to its 2027 budget: a record €1.3 billion, up 5.4%",
+      "title": "Málaga Airport handled 1.86 million passengers in November, up 6.3%, ranking third in Spain",
       "source": "malagaes.com",
-      "url": "https://www.malagaes.com/el-pleno-del-ayuntamiento-de-malaga-da-aprobacion-inicial-al-presupuesto-municipal-para-2027-que-supera-por-primera-vez-los-1-300-millones-de-euros-y-crece-un-54/"
+      "url": "https://www.malagaes.com/aeropuerto-de-malaga-noviembre-2026-pasajeros/"
     }
   ]
 }
