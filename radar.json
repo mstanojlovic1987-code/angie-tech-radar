@@ -1,47 +1,47 @@
 {
-  "generated_at": "Fri 18 Dec 06:55",
+  "generated_at": "Sat 19 Dec 06:46",
   "items": [
     {
       "topic": "AI",
-      "title": "Mistral releases two open-weight models, Mistral Nano and the 422B-parameter Flash 5, to rival Chinese labs",
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      "title": "Anthropic launches Claude Conjectures: up to $100M in grants to test biology hypotheses found by Claude agents",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/conjectures"
     },
     {
       "topic": "AI",
-      "title": "Lovable's AI app builder can now build native iOS and Android apps and submit them to app stores",
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+      "title": "OpenAI's GPT-Live-1.2 lets ChatGPT voice mode see through your camera while it talks, now the default model",
+      "source": "engadget.com",
+      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/"
     },
     {
       "topic": "AI",
-      "title": "US Commerce Secretary Lutnick plans a rule requiring AI chips smuggled into China to be remotely disabled",
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      "title": "Thinking Machines unveils Inkling Interaction, a full-duplex real-time voice, video and screen model",
+      "source": "thinkingmachines.ai",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
     },
     {
       "topic": "Gaming",
-      "title": "Circana: GTA VI is the biggest US game launch ever, pushing November spending to a record $7.14 billion",
-      "source": "invenglobal.com",
-      "url": "https://www.invenglobal.com/articles/30158/gta-vi-delivers-the-biggest-video-game-launch-in-us-history-says-circana"
+      "title": "IO Interactive starts work on a 007 First Light sequel with Amazon MGM after about five million sales",
+      "source": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm"
     },
     {
       "topic": "Gaming",
-      "title": "GameMaker announces layoffs and a restructuring, saying it must change its business model",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/"
+      "title": "Sony CEO Totoki says there's no rush for a next-gen console as PS5 passes 100 million units",
+      "source": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
     },
     {
       "topic": "Gadgets",
-      "title": "Apple's Home Collection goes on sale: seven LG-made smart home devices, from a $249.95 doorbell to cameras",
-      "source": "digitaltrends.com",
-      "url": "https://digitaltrends.com/home/apple-home-collection-lg-accessories-on-sale"
+      "title": "Stanford study: Galaxy Watch sleep apnea feature matched 94% of moderate-to-severe hospital diagnoses",
+      "source": "sammobile.com",
+      "url": "https://www.sammobile.com/news/galaxy-watches-matched-94-percent-sleep-apnea-test-results-stanford-study/"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga Airport handled 1.86 million passengers in November, up 6.3%, ranking third in Spain",
-      "source": "malagaes.com",
-      "url": "https://www.malagaes.com/aeropuerto-de-malaga-noviembre-2026-pasajeros/"
+      "title": "Málaga raises its long-planned Music Auditorium budget to €249M after a void tender; completion eyed for 2031",
+      "source": "elespanol.com",
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261218/millones-auditorio-malaga-torre-lleva-decadas-sonando-apunta/1003744498643_0.html"
     }
   ]
 }
