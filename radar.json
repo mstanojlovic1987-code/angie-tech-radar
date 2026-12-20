@@ -1,47 +1,47 @@
 {
-  "generated_at": "Sat 19 Dec 06:46",
+  "generated_at": "Sun 20 Dec 06:48",
   "items": [
     {
       "topic": "AI",
-      "title": "Anthropic launches Claude Conjectures: up to $100M in grants to test biology hypotheses found by Claude agents",
-      "source": "anthropic.com",
-      "url": "https://www.anthropic.com/conjectures"
+      "title": "Anthropic's next Opus model will refuse LLM pretraining research help; next big training run delayed 6+ weeks",
+      "source": "investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077"
     },
     {
       "topic": "AI",
-      "title": "OpenAI's GPT-Live-1.2 lets ChatGPT voice mode see through your camera while it talks, now the default model",
-      "source": "engadget.com",
-      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/"
+      "title": "Meta releases Muse Glimmer 1.5, a 30B Apache 2.0 open-weights coding model that runs locally on one consumer GPU",
+      "source": "thenewstack.io",
+      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
     },
     {
       "topic": "AI",
-      "title": "Thinking Machines unveils Inkling Interaction, a full-duplex real-time voice, video and screen model",
-      "source": "thinkingmachines.ai",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+      "title": "OpenAI brings Skydive voice control of your computer to ChatGPT on Windows, with a free weekly trial for Plus users",
+      "source": "newsbytesapp.com",
+      "url": "https://www.newsbytesapp.com/news/science/chatgpt-s-skydive-voice-control-arrives-on-windows/story"
     },
     {
       "topic": "Gaming",
-      "title": "IO Interactive starts work on a 007 First Light sequel with Amazon MGM after about five million sales",
-      "source": "gamedeveloper.com",
-      "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm"
+      "title": "Xbox and Skydance announce the first Halo feature film and a Warcraft TV series from the Fallout show producers",
+      "source": "news.xbox.com",
+      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
     },
     {
       "topic": "Gaming",
-      "title": "Sony CEO Totoki says there's no rush for a next-gen console as PS5 passes 100 million units",
-      "source": "gamedeveloper.com",
-      "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation"
+      "title": "Call of Duty: Modern Warfare 4 free trial is live on Switch 2 until Dec 21, with multiplayer and full DMZ mode",
+      "source": "nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2"
     },
     {
       "topic": "Gadgets",
-      "title": "Stanford study: Galaxy Watch sleep apnea feature matched 94% of moderate-to-severe hospital diagnoses",
-      "source": "sammobile.com",
-      "url": "https://www.sammobile.com/news/galaxy-watches-matched-94-percent-sleep-apnea-test-results-stanford-study/"
+      "title": "TP-Link Systems renames itself Arqorem amid the US router ban; TP-Link, Deco and Tapo product brands stay",
+      "source": "dongknows.com",
+      "url": "https://dongknows.com/tp-link-systems-changes-its-name-to-arqorem/"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga raises its long-planned Music Auditorium budget to €249M after a void tender; completion eyed for 2031",
+      "title": "Málaga's €83M Metro dispute with the Junta reaches final stage as two court cases await TSJA rulings",
       "source": "elespanol.com",
-      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261218/millones-auditorio-malaga-torre-lleva-decadas-sonando-apunta/1003744498643_0.html"
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261219/pulso-judicial-millones-metro-malaga-entra-recta-final-litigios-esperan-sentencia/1003744494212_0.html"
     }
   ]
 }
