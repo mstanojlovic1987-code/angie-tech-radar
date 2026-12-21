@@ -1,47 +1,47 @@
 {
-  "generated_at": "Sun 20 Dec 06:48",
+  "generated_at": "Mon 21 Dec 06:46",
   "items": [
     {
       "topic": "AI",
-      "title": "Anthropic's next Opus model will refuse LLM pretraining research help; next big training run delayed 6+ weeks",
-      "source": "investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077"
+      "title": "OpenAI says an internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture; not yet verified",
+      "source": "thenextweb.com",
+      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
     },
     {
       "topic": "AI",
-      "title": "Meta releases Muse Glimmer 1.5, a 30B Apache 2.0 open-weights coding model that runs locally on one consumer GPU",
-      "source": "thenewstack.io",
-      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+      "title": "US Senate unanimously passes AI chip export-control package; House expected to fast-track vote Monday",
+      "source": "thenextweb.com",
+      "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
     },
     {
       "topic": "AI",
-      "title": "OpenAI brings Skydive voice control of your computer to ChatGPT on Windows, with a free weekly trial for Plus users",
-      "source": "newsbytesapp.com",
-      "url": "https://www.newsbytesapp.com/news/science/chatgpt-s-skydive-voice-control-arrives-on-windows/story"
+      "title": "Meta links Muse AI chats to Instagram and Facebook via new Interests feature; personalized ads from March 31",
+      "source": "the-decoder.com",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
     },
     {
       "topic": "Gaming",
-      "title": "Xbox and Skydance announce the first Halo feature film and a Warcraft TV series from the Fallout show producers",
-      "source": "news.xbox.com",
-      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+      "title": "Megabonk's secret developer revealed as YouTuber DaniDev, who made it to prove his games don't sell on his fame",
+      "source": "pcgamer.com",
+      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
     },
     {
       "topic": "Gaming",
-      "title": "Call of Duty: Modern Warfare 4 free trial is live on Switch 2 until Dec 21, with multiplayer and full DMZ mode",
-      "source": "nintendolife.com",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2"
+      "title": "Ken Levine says he is not meaningfully involved in the ground-up BioShock remake planned for 2028",
+      "source": "pcgamer.com",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
     },
     {
       "topic": "Gadgets",
-      "title": "TP-Link Systems renames itself Arqorem amid the US router ban; TP-Link, Deco and Tapo product brands stay",
-      "source": "dongknows.com",
-      "url": "https://dongknows.com/tp-link-systems-changes-its-name-to-arqorem/"
+      "title": "HP previews CES 2027 EliteBook X laptops with Intel Core Ultra Series 4 (70 TOPS NPU), due March 2027",
+      "source": "digitaltrends.com",
+      "url": "https://www.digitaltrends.com/computing/hp-elitebook-x-zbook-ultra-intel-core-ultra-series-4-amd-ryzen-ai-500/"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga's €83M Metro dispute with the Junta reaches final stage as two court cases await TSJA rulings",
+      "title": "Junta's new Costa del Sol plan proposes turning the A-7 into a metropolitan boulevard with public transport lanes",
       "source": "elespanol.com",
-      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261219/pulso-judicial-millones-metro-malaga-entra-recta-final-litigios-esperan-sentencia/1003744494212_0.html"
+      "url": "https://www.elespanol.com/malaga/20261220/autovia-bulevar-cambio-junta-plantea-a-7-costa-sol/1003744494790_0.html"
     }
   ]
 }
