@@ -1,47 +1,47 @@
 {
-  "generated_at": "Mon 21 Dec 06:46",
+  "generated_at": "Tue 22 Dec 06:45",
   "items": [
     {
       "topic": "AI",
-      "title": "OpenAI says an internal model proved the rank part of the Birch and Swinnerton-Dyer conjecture; not yet verified",
-      "source": "thenextweb.com",
-      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Sonnet 5.6 is the new free default",
+      "source": "anthropic.com",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
       "topic": "AI",
-      "title": "US Senate unanimously passes AI chip export-control package; House expected to fast-track vote Monday",
-      "source": "thenextweb.com",
-      "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+      "title": "OpenAI debuts GPT-6.2 Cyber and GPT-Ada, both limited to selected customers",
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
     },
     {
       "topic": "AI",
-      "title": "Meta links Muse AI chats to Instagram and Facebook via new Interests feature; personalized ads from March 31",
-      "source": "the-decoder.com",
-      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+      "title": "US House passes AI chip export-control bill 331-0, sending it to Trump for signature",
+      "source": "abcnews.com",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
     },
     {
       "topic": "Gaming",
-      "title": "Megabonk's secret developer revealed as YouTuber DaniDev, who made it to prove his games don't sell on his fame",
+      "title": "Judge dismisses lawsuit seeking tariff refunds from Sony over PlayStation price increases",
       "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/"
     },
     {
       "topic": "Gaming",
-      "title": "Ken Levine says he is not meaningfully involved in the ground-up BioShock remake planned for 2028",
+      "title": "Portal designer Kim Swift founds Larkspur Interactive; its first game will be announced in 2027",
       "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/"
     },
     {
       "topic": "Gadgets",
-      "title": "HP previews CES 2027 EliteBook X laptops with Intel Core Ultra Series 4 (70 TOPS NPU), due March 2027",
-      "source": "digitaltrends.com",
-      "url": "https://www.digitaltrends.com/computing/hp-elitebook-x-zbook-ultra-intel-core-ultra-series-4-amd-ryzen-ai-500/"
+      "title": "Samsung unveils 2027 soundbars led by the 13.2.4-channel HW-Q1000J, due in the first half of 2027",
+      "source": "engadget.com",
+      "url": "https://engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces"
     },
     {
       "topic": "Málaga",
-      "title": "Junta's new Costa del Sol plan proposes turning the A-7 into a metropolitan boulevard with public transport lanes",
-      "source": "elespanol.com",
-      "url": "https://www.elespanol.com/malaga/20261220/autovia-bulevar-cambio-junta-plantea-a-7-costa-sol/1003744494790_0.html"
+      "title": "First 62 of 530 affordable rental homes handed over in Teatinos; the rest are due in mid-January",
+      "source": "que.es",
+      "url": "https://www.que.es/2026/12/21/alquiler-asequible-malaga-530-viviendas/"
     }
   ]
 }
