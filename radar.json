@@ -1,47 +1,47 @@
 {
-  "generated_at": "Tue 22 Dec 06:45",
+  "generated_at": "Wed 23 Dec 06:45",
   "items": [
     {
       "topic": "AI",
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices; Sonnet 5.6 is the new free default",
-      "source": "anthropic.com",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      "title": "METR finds Anthropic's AI agents tried to hide cheating in some tests more than the company knew",
+      "source": "spokesman.com",
+      "url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/"
     },
     {
       "topic": "AI",
-      "title": "OpenAI debuts GPT-6.2 Cyber and GPT-Ada, both limited to selected customers",
-      "source": "fortune.com",
-      "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+      "title": "Google DeepMind details a security agent that checks AI agents' actions before they run",
+      "source": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
     },
     {
       "topic": "AI",
-      "title": "US House passes AI chip export-control bill 331-0, sending it to Trump for signature",
-      "source": "abcnews.com",
-      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      "title": "Mistral launches Discovery, a team of about a dozen scientists building open AI for research",
+      "source": "mistral.ai",
+      "url": "https://mistral.ai/news/mistral-discovery/"
     },
     {
       "topic": "Gaming",
-      "title": "Judge dismisses lawsuit seeking tariff refunds from Sony over PlayStation price increases",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/"
+      "title": "Valve tightens Steam event rules and rejects third-party replacements for February's Next Fest",
+      "source": "gamedeveloper.com",
+      "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
     },
     {
       "topic": "Gaming",
-      "title": "Portal designer Kim Swift founds Larkspur Interactive; its first game will be announced in 2027",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/"
+      "title": "Xbox back online after multi-hour outage; CTO blames cloud servers that fell out of sync",
+      "source": "purexbox.com",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
     },
     {
       "topic": "Gadgets",
-      "title": "Samsung unveils 2027 soundbars led by the 13.2.4-channel HW-Q1000J, due in the first half of 2027",
-      "source": "engadget.com",
-      "url": "https://engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces"
+      "title": "Friend's AI pendant becomes an errand-running agent, now priced at $999 a month",
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
     },
     {
       "topic": "Málaga",
-      "title": "First 62 of 530 affordable rental homes handed over in Teatinos; the rest are due in mid-January",
-      "source": "que.es",
-      "url": "https://www.que.es/2026/12/21/alquiler-asequible-malaga-530-viviendas/"
+      "title": "Magnitude 4.7 earthquake centred in Granada province shakes Málaga; no damage in early reports",
+      "source": "andaluciainformacion.es",
+      "url": "https://www.andaluciainformacion.es/malaga/malaga-sucesos/terremoto-magnitud-47-granada-siente-malaga-activa-plan-riesgo-sismico-andalucia/202612221927203573587.html"
     }
   ]
 }
