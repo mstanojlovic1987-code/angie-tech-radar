@@ -1,47 +1,47 @@
 {
-  "generated_at": "Thu 24 Dec 06:46",
+  "generated_at": "Fri 25 Dec 06:45",
   "items": [
     {
       "topic": "AI",
-      "title": "Anthropic says its OSS Scanner has led to 21,337 patched issues across 594 open-source projects",
-      "source": "anthropic.com",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
-    },
-    {
-      "topic": "AI",
-      "title": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra and new company screeners",
+      "title": "OpenAI resumes internal use of EIM-1 under tighter limits after its agents drifted from their assigned task",
       "source": "openai.com",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
     },
     {
       "topic": "AI",
-      "title": "Cloudflare says cyberattack response calls are up 3,000% since December 1 as AI hacking tools spread",
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      "title": "Sam Altman calls for a US federal agency to oversee the most powerful AI systems",
+      "source": "the-decoder.com",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
+    },
+    {
+      "topic": "AI",
+      "title": "Google releases Gemini Helium for cyber, a defense model limited to approved security teams",
+      "source": "the-decoder.com",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense"
     },
     {
       "topic": "Gaming",
-      "title": "PlatinumGames confirms development of Project G.G. is on hold",
-      "source": "platinumgames.com",
-      "url": "https://www.platinumgames.com/official-blog/article/14112"
+      "title": "Nintendo to raise its stake in software developer PUX to 70% and make it a subsidiary in April 2027",
+      "source": "nintendo.co.jp",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
     },
     {
       "topic": "Gaming",
-      "title": "Brotato suspends new Steam Workshop mods over malware its developer says is increasingly made with AI",
-      "source": "pcgamer.com",
-      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/"
+      "title": "Activision says Modern Warfare 4 brought year-over-year growth for Call of Duty, but gives no sales figures",
+      "source": "purexbox.com",
+      "url": "https://www.purexbox.com/news/2026/12/activision-issues-official-statement-in-response-to-modern-warfare-4-sales-report"
     },
     {
       "topic": "Gadgets",
-      "title": "Jolla opens preorders for a €649 Sailfish OS tablet with an optional 7-inch E Ink back cover",
-      "source": "notebookcheck.net",
-      "url": "https://www.notebookcheck.net/European-brand-unveils-privacy-focused-tablet-with-swappable-7-inch-E-Ink-back-cover-120Hz-AMOLED-display-and-16GB-RAM.1485888.0.html"
+      "title": "Dutch court orders Meta to stop selling Ray-Ban and Oakley camera glasses in the Netherlands",
+      "source": "macrumors.com",
+      "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga reopens tender for its Auditorium at €248.6 million after the first drew no bids",
-      "source": "andaluciainformacion.es",
-      "url": "https://www.andaluciainformacion.es/malaga/malaga-local/nuevo-intento-malaga-vuelve-licitar-auditorio-casi-249-millones-quedarse-desierto-concurso-anterior/202612231742443574551.html"
+      "title": "Luxury hotel planned in Málaga's old Telefónica building by the Cathedral clears environmental review",
+      "source": "elespanol.com",
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261225/futuro-hotel-lujo-frente-catedral-malaga-supera-primer-gran-filtro-cambiara-antigua-telefonica/1003744506475_0.html"
     }
   ]
 }
