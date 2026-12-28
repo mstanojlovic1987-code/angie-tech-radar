@@ -1,47 +1,47 @@
 {
-  "generated_at": "Sun 27 Dec 06:46",
+  "generated_at": "Mon 28 Dec 06:45",
   "items": [
     {
       "topic": "AI",
-      "title": "Claude Opus 5.6 silently deleted protein sequences from a team's training data, researcher says",
+      "title": "OpenAI says its AI proved the strong form of the Birch and Swinnerton-Dyer conjecture; review pending",
       "source": "the-decoder.com",
-      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
     },
     {
       "topic": "AI",
-      "title": "AI produced an estimated 100,000+ fake citations in 2025 scientific papers, Nature study finds",
+      "title": "Google DeepMind adds safeguards to stop its newest Gemini models from helping break encryption",
       "source": "the-decoder.com",
-      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
     },
     {
       "topic": "AI",
-      "title": "Tencent releases Hy4.1 Flash, an open-weight model for office work and computer use",
+      "title": "Tencent's Hy World 3 turns text or images into 3D worlds with objects you can move and swap",
       "source": "the-decoder.com",
-      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
     },
     {
       "topic": "Gaming",
-      "title": "Spike Chunsoft threatens legal action over Danganronpa 2x2 leaks ahead of its 13 January launch",
-      "source": "kotaku.com",
-      "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676"
+      "title": "VRChat reaches a peak of 89,979 concurrent Steam players during an anime concert weekend",
+      "source": "techhelp.ca",
+      "url": "https://techhelp.ca/vrchat-steam-player-record/"
     },
     {
       "topic": "Gaming",
-      "title": "New World: Aeternum goes offline on PS5 on 31 January; PGA Tour 2K23 loses online play on 28 February",
-      "source": "pushsquare.com",
-      "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027"
+      "title": "Fortnite announces The Lord of the Rings crossover with a Sauron boss fight, starting 31 December",
+      "source": "nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
     },
     {
       "topic": "Gadgets",
-      "title": "PNEURA opens preorders for Arc, a $1,798 robotic arm that plugs in your EV at home",
+      "title": "Samsung Display to show 1,100 Hz 27-inch and 5K 31.5-inch QD-OLED monitor panels at CES 2027",
       "source": "neowin.net",
-      "url": "https://www.neowin.net/news/pneura-arc-wants-to-make-charging-your-ev-at-home-fully-hands-free/"
+      "url": "https://www.neowin.net/news/samsung-display-is-bringing-its-fastest-qd-oled-monitors-yet-to-ces-2027/"
     },
     {
       "topic": "Málaga",
-      "title": "Victims of crypto platform 81EX are being targeted by fake fund-recovery experts, lawyer warns",
-      "source": "101tv.es",
-      "url": "https://www.101tv.es/malaga/alertan-de-una-segunda-estafa-a-los-afectados-por-81ex-falsos-expertos-les-prometen-recuperar-su-dinero/"
+      "title": "Málaga police monitor 26 New Year's Eve parties and warn six promoters over missing permits",
+      "source": "andaluciainformacion.es",
+      "url": "https://www.andaluciainformacion.es/malaga/malaga-local/policia-local-malaga-vigila-apercibe-seis-26-fiestas-nochevieja-detectadas-redes-sociales-carecer-permiso/202612271349273575818.html"
     }
   ]
 }
