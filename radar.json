@@ -1,47 +1,47 @@
 {
-  "generated_at": "Mon 28 Dec 06:45",
+  "generated_at": "Tue 29 Dec 06:45",
   "items": [
     {
       "topic": "AI",
-      "title": "OpenAI says its AI proved the strong form of the Birch and Swinnerton-Dyer conjecture; review pending",
-      "source": "the-decoder.com",
-      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+      "title": "China submits its first comprehensive AI law, an 81-article draft, to the legislature for first reading",
+      "source": "news.cn",
+      "url": "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html"
     },
     {
       "topic": "AI",
-      "title": "Google DeepMind adds safeguards to stop its newest Gemini models from helping break encryption",
+      "title": "Anthropic disables a device-check feature in Claude Desktop after criticism of undisclosed data collection",
       "source": "the-decoder.com",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
     },
     {
       "topic": "AI",
-      "title": "Tencent's Hy World 3 turns text or images into 3D worlds with objects you can move and swap",
+      "title": "Google will bar AI agents from Ad Manager without its explicit permission starting in January 2027",
       "source": "the-decoder.com",
-      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
     },
     {
       "topic": "Gaming",
-      "title": "VRChat reaches a peak of 89,979 concurrent Steam players during an anime concert weekend",
-      "source": "techhelp.ca",
-      "url": "https://techhelp.ca/vrchat-steam-player-record/"
-    },
-    {
-      "topic": "Gaming",
-      "title": "Fortnite announces The Lord of the Rings crossover with a Sauron boss fight, starting 31 December",
+      "title": "Pokémon Pokopia tops Nintendo's list of Japan's most-downloaded Switch 2 games of 2026",
       "source": "nintendolife.com",
-      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update"
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026"
+    },
+    {
+      "topic": "Gaming",
+      "title": "Slime Rancher 2 comes to Nintendo Switch 2 on 13 January with an exclusive in-game toy",
+      "source": "nintendolife.com",
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy"
     },
     {
       "topic": "Gadgets",
-      "title": "Samsung Display to show 1,100 Hz 27-inch and 5K 31.5-inch QD-OLED monitor panels at CES 2027",
-      "source": "neowin.net",
-      "url": "https://www.neowin.net/news/samsung-display-is-bringing-its-fastest-qd-oled-monitors-yet-to-ces-2027/"
+      "title": "Samsung unveils a nearly 1-inch 200MP phone camera sensor with 4K video at up to 180 fps",
+      "source": "sammobile.com",
+      "url": "https://www.sammobile.com/news/samsung-unveils-a-nearly-1-inch-200mp-camera-sensor/"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga police monitor 26 New Year's Eve parties and warn six promoters over missing permits",
-      "source": "andaluciainformacion.es",
-      "url": "https://www.andaluciainformacion.es/malaga/malaga-local/policia-local-malaga-vigila-apercibe-seis-26-fiestas-nochevieja-detectadas-redes-sociales-carecer-permiso/202612271349273575818.html"
+      "title": "Málaga Metro set to miss 20 million riders in 2026, with about 19.7 million expected",
+      "source": "elespanol.com",
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261229/metro-malaga-volvera-quedarse-puertas-millones-viajeros/1003744505819_0.html"
     }
   ]
 }
