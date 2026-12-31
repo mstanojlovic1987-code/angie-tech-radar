@@ -1,47 +1,47 @@
 {
-  "generated_at": "Wed 30 Dec 06:45",
+  "generated_at": "Thu 31 Dec 06:46",
   "items": [
     {
       "topic": "AI",
-      "title": "Google says an intruder copied code from two Gemini 4 models in a cloud testing environment",
-      "source": "blog.google",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-    },
-    {
-      "topic": "AI",
-      "title": "US House panel sets 9 February AI safety hearing featuring Musk, Zuckerberg, Altman, Amodei and Pichai",
-      "source": "engadget.com",
-      "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/"
-    },
-    {
-      "topic": "AI",
-      "title": "OpenAI's Codex Cloud adds live, interactive previews of iPhone and iPad apps in the browser",
+      "title": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, New York Times reports",
       "source": "the-decoder.com",
-      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+    },
+    {
+      "topic": "AI",
+      "title": "Anthropic extends default 30-day data retention to Opus 5.6, limiting zero-retention business deals",
+      "source": "the-decoder.com",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+    },
+    {
+      "topic": "AI",
+      "title": "South Korea approves KRW 4.645 trillion public investment in a privately led frontier AI company",
+      "source": "unite.ai",
+      "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
     },
     {
       "topic": "Gaming",
-      "title": "Warhammer 40,000: Dark Heresy delayed from 28 January to 25 February 2027 for extra polish",
-      "source": "gamerant.com",
-      "url": "https://gamerant.com/warhammer-40k-dark-heresy-release-date-delayed/"
+      "title": "PlayStation Plus January games: Ghost of Yōtei Legends, Kena, Party Animals and Tails of Iron 2",
+      "source": "blog.playstation.com",
+      "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
     },
     {
       "topic": "Gaming",
-      "title": "Xbox reveals a $79.99 Lunar New Year Special Edition controller, on sale 26 January",
-      "source": "news.xbox.com",
-      "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+      "title": "Hide-and-seek hit Meccha Chameleon passes 22 million copies sold, with more platforms planned",
+      "source": "noisypixel.net",
+      "url": "https://noisypixel.net/meccha-chameleon-22-million-copies-sold-2027-content-new-platforms/"
     },
     {
       "topic": "Gadgets",
-      "title": "Samsung adds hearing aid features to Galaxy Buds 3 Pro and Buds 4 Pro in the US",
-      "source": "engadget.com",
-      "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/"
+      "title": "Samsung to show six new Odyssey gaming monitors at CES 2027, including a 42-inch curved 4K OLED",
+      "source": "news.samsung.com",
+      "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga city's 2027 procurement plan lists 1,011 major contracts worth over €1.288 billion",
-      "source": "teleprensa.com",
-      "url": "https://www.teleprensa.com/andalucia/malaga/luz-verde-plan-anual-contratacion-ayuntamiento-malaga-mas-1288-millones-euros/202612291317262590522.html"
+      "title": "Málaga to spend €3.96 million on microbe-based odour control at the Guadalhorce wastewater plant",
+      "source": "elespanol.com",
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261230/combatira-malaga-peste-depuradora-guadalhorce-millones-microorganismos/1003744511669_0.html"
     }
   ]
 }
