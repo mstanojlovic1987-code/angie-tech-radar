@@ -1,47 +1,47 @@
 {
-  "generated_at": "Thu 31 Dec 06:46",
+  "generated_at": "Fri 1 Jan 06:46",
   "items": [
     {
       "topic": "AI",
-      "title": "SpaceX engineers used Anthropic's Claude to help train Grok for over a year, New York Times reports",
-      "source": "the-decoder.com",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+      "title": "River AI releases River-1-Base, a 2.66-trillion-parameter open-weight model with 1M-token context",
+      "source": "river.ai",
+      "url": "https://river.ai/river-1-base"
     },
     {
       "topic": "AI",
-      "title": "Anthropic extends default 30-day data retention to Opus 5.6, limiting zero-retention business deals",
-      "source": "the-decoder.com",
-      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
-    },
-    {
-      "topic": "AI",
-      "title": "South Korea approves KRW 4.645 trillion public investment in a privately led frontier AI company",
+      "title": "Anthropic apologizes for two Claude privacy incidents and starts audits of vendors and data collection",
       "source": "unite.ai",
-      "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
+      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+    },
+    {
+      "topic": "AI",
+      "title": "Anthropic says it repelled cyberattacks around the time hackers stole Gemini code from Google",
+      "source": "bleepingcomputer.com",
+      "url": "https://bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
     },
     {
       "topic": "Gaming",
-      "title": "PlayStation Plus January games: Ghost of Yōtei Legends, Kena, Party Animals and Tails of Iron 2",
-      "source": "blog.playstation.com",
-      "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+      "title": "Crimson Desert was 2026's top-grossing new Steam game with an estimated $330M, GameSensor data shows",
+      "source": "tech4gamers.com",
+      "url": "https://tech4gamers.com/crimson-desert-best-selling-steam-game/"
     },
     {
       "topic": "Gaming",
-      "title": "Hide-and-seek hit Meccha Chameleon passes 22 million copies sold, with more platforms planned",
+      "title": "Red Art Games puts PlayStation discs first in 2027, ahead of Sony's January 2028 disc cutoff",
       "source": "noisypixel.net",
-      "url": "https://noisypixel.net/meccha-chameleon-22-million-copies-sold-2027-content-new-platforms/"
+      "url": "https://noisypixel.net/red-art-games-playstation-physical-releases-2027-switch-delays/"
     },
     {
       "topic": "Gadgets",
-      "title": "Samsung to show six new Odyssey gaming monitors at CES 2027, including a 42-inch curved 4K OLED",
-      "source": "news.samsung.com",
-      "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027"
+      "title": "Gigabyte unveils seven CES 2027 monitors, led by a 32-inch 4K QD-OLED running at 360Hz",
+      "source": "tftcentral.co.uk",
+      "url": "https://tftcentral.co.uk/news/gigabyte-announce-their-new-monitor-line-up-for-ces-2027"
     },
     {
       "topic": "Málaga",
-      "title": "Málaga to spend €3.96 million on microbe-based odour control at the Guadalhorce wastewater plant",
+      "title": "Málaga mayor names housing the top challenge for 2027 as city budget passes €1.3 billion for first time",
       "source": "elespanol.com",
-      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261230/combatira-malaga-peste-depuradora-guadalhorce-millones-microorganismos/1003744511669_0.html"
+      "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261231/torre-situa-vivienda-gran-reto-malaga-ganar-agilidad-eficacia/1003744513058_0.html"
     }
   ]
 }
